@@ -1,0 +1,184 @@
+untracked->(U)
+	unmodified->
+		modified->(M)
+			staged->(A)
+			 ->ready to commit 
+	
+step 1:open project folder->cmd/terminal->
+
+>git config --global user.name <username>
+>git config --global user.email <email address>
+
+step 2:check credential set or not to local git
+
+>git config --global user.name 
+>git config --global user.email
+
+step 3:initialize new repo
+>git init 
+
+step 4:check status (untracked-red color ,tracked -green color)
+
+>git status
+
+step 5:create new file 
+>touch filename.extension
+
+step 6:stage file making ready to commit file
+
+>git add -a [a-all]
+
+
+step 7:commit with msg
+
+>git commit -a -m "msg what changes yo made or something else" [a-all or give filename.exetention]  
+
+step 8: discard changes we made to file or Directory
+
+synt:git checkout <filename.extension>/<-f >[-f means all changes discard to previous commit]
+
+>git checkout -f
+>git checkout index.html
+
+step 9:see commit log who did when did details
+
+>git log
+
+
+step 10:see commit and after commit modified difference 
+
+>git diff
+
+step 11:see all your  files 
+>ls 
+
+step 12:Delete/remove files
+
+synt :git rm <filename.exetention>
+
+>git rm index.html
+
+
+step 13: add to github
+synt :git remote add origin <repo url>
+>git remote add origin https://github.com/prasad-bigdp/placement-ang-11.git
+step 14 :finally upload to github
+>git push -u origin main
+
+
+
+=================================================
+
+git is a distrubuted version control system
+download & install git
+check "git -v" in cmd
+terminal --> new terminal 
+git init
+git add .
+git commit -m "git demo to students"
+
+git remote add origin https://github.com/prasad-bigdp/placement-ang-11.git
+git push -u origin main
+
+-----------extra
+git remote 
+give short name as origin for remore url
+
+git remote -v 
+gives repo links 
+
+
+git push origin master
+private repo
+if error
+--------------
+
+===================final cmnds=================================
+//echo "# gpractiseremoterepo" >> README.md
+1.git init
+2.git add filname.exetension / git add .   /git add -A
+3.git commit -m "first commit"
+ .git branch -M main   --> rename branch
+5.git remote add origin https://github.com/devil10234/gpractiseremoterepo.git
+---------------------------------------------------------------------------------------
+To view the current remote repository (remote URL) associated with your local Git repository,
+ use:  
+
+ .git remote -v
+
+
+This will list all configured remote repositories along with their URLs.
+git push -u origin main
+-------------------------------------------------------------------------------
+
+6.git push -u origin  main   [if origin(should same local(git) and remote(github)) 
+			     main then main if master then master ]
+
+
+
+==========vim============
+vi
+Basic Vim Commands:
+Opening a File
+
+vim <filename>  # Open a file in Vim
+Modes in Vim
+Normal mode (default): For navigation and commands.
+
+Insert mode (for editing): Press i, a, o to enter.
+
+Command mode (for saving, exiting, searching): Press : in normal mode.
+
+Exiting Vim
+Command	Action
+imp esc then below cmnds
+:q	Quit (if no changes)
+:q!	Quit without saving
+:wq or ZZ	Save and quit
+:x	Save and quit (only if changes exist)
+
+1.enter to vim - vi <filename > /<filename.exetension>
+2.i /a/o open file in writing mode insert text
+3. esc + :wq   -->save and exit
+
+
+>>>read cat <filename.exetension>
+=========vim end=============================
+git pull --rebase   -->best no extra commit 
+git pull --no-rebase -->extra commit
+
+Key Differences
+=========================================================================================================
+Feature				|	git pull --rebase		     |	git pull --no-rebase	|
+---------------------------------------------------------------------------------------------------------
+Merge commits created?		|	❌ No				     |  ✅ Yes			|
+Commit history style		|	🚀 Linear			     |	🌿 Branched		|
+Keeps original commit order?	|	❌ No (Rewrites commits)	     |	✅ Yes			|
+Risk of conflicts?		|	⚠️ Higher (manual resolution needed) |	🟢 Lower  		|
+=========================================================================================================
+
+
+continue.....46(before this check for gitignore)
+main branch is master
+
+git status
+
+create new branch 
+>git branch branch1
+
+	...by default on branch master need to change
+
+	to go for/use feture1 branch
+>git checkout feture1, feture1 have all the data from master  till it  is(feture) created
+...want to go back to master >git checkout master
+..want to feture1 >git checkout feature1
+
+
+if want to merge branches
+1.got to branch in which want to merge
+>git checkout master
+2.merge into master 
+>git merge feture1
+----
+crete and switch to branch using 1 command only
+>git checkout -b flaskintegrate
